@@ -1,0 +1,8 @@
+# Console Todo Application Requirements
+# Python 3.13+ required
+
+# Testing framework
+pytest>=7.0.0
+
+# Development tools (optional)
+# For potential future extensions
